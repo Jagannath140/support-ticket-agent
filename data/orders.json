@@ -1,0 +1,6 @@
+{
+  "TG-1001": {"email": "arjun@example.com", "item": "Tamberlane Espresso One", "total_inr": 24999, "status": "delivered", "ordered_on": "2026-12-05", "delivered_on": "2026-12-09"},
+  "TG-1002": {"email": "meera@example.com", "item": "Hand Grinder Pro", "total_inr": 4499, "status": "processing", "ordered_on": "2026-12-22", "estimated_delivery": "2026-12-29"},
+  "TG-1003": {"email": "kabir@example.com", "item": "Pour-over Kettle", "total_inr": 2799, "status": "shipped", "ordered_on": "2026-12-19", "estimated_delivery": "2026-12-26"},
+  "TG-1004": {"email": "sana@example.com", "item": "House Blend Beans 500g", "total_inr": 650, "status": "delivered", "ordered_on": "2026-12-10", "delivered_on": "2026-12-14"}
+}
